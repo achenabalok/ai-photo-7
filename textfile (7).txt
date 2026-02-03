@@ -1,0 +1,66 @@
+{
+  "subject": {
+    "name": "Jennie Kim",
+    "group": "BLACKPINK",
+    "pose": {
+      "shot_type": "medium-long",
+      "body_orientation": "three-quarter profile",
+      "torso": "twisted slightly to look back over left shoulder",
+      "hands": "resting gently on upper thighs",
+      "posture": "upright with slight arch in back",
+      "expression": "serious and confident",
+      "gaze": "direct, piercing, alluring"
+    }
+  },
+  "outfit": {
+    "type": "mini dress",
+    "style": "off-the-shoulder",
+    "color": "cream or pale butter-yellow",
+    "material": "velvet or high-quality jersey blend",
+    "features": {
+      "ruched": "bodice and sleeves",
+      "sleeves": "long, slouchy at wrists",
+      "zipper_detail": "small, subtle at side hem"
+    },
+    "accessories": "minimal, no visible jewelry",
+    "nails": {
+      "shape": "long almond",
+      "color": "nude or beige"
+    }
+  },
+  "hair_and_makeup": {
+    "hair": {
+      "color": "dark",
+      "style": "long, loose natural waves",
+      "parting": "middle"
+    },
+    "makeup": {
+      "look": "no-makeup makeup",
+      "complexion": "flawless, matte",
+      "lip": "subtle nude",
+      "eyes": "light makeup emphasizing cat-like shape"
+    }
+  },
+  "lighting_and_environment": {
+    "background": {
+      "type": "plain textured wall",
+      "color": "off-white or light grey",
+      "props": "none"
+    },
+    "lighting": {
+      "type": "soft, directional",
+      "source": "upper right",
+      "effect": "soft shadow cast on wall to left, no harsh contrasts"
+    },
+    "skin": {
+      "tone": "luminous white",
+      "texture": "realistic sweat sheen, subtle moisture highlights on collarbones, shoulders, cheekbones, pores and micro-detail intact",
+      "reaction_to_light": "dynamic, cinematic"
+    }
+  },
+  "image_properties": {
+    "width": 504,
+    "height": 1002,
+    "orientation": "vertical"
+  }
+}
